@@ -1,0 +1,179 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Aline Dos Santos | Product Design Lead</title>
+    <meta name="description" content="Trabalho com produtos digitais, software e sistemas operacionais." />
+    <link rel="icon" href="favicon.ico" />
+    <link rel="stylesheet" href="https://use.typekit.net/wxs8uwt.css" />
+    <link rel="stylesheet" href="css/style.css" />
+    <script>
+      // Liga as lâminas e, na primeira visita, a animação de abertura
+      document.documentElement.classList.add("laminas");
+      try {
+        if (!sessionStorage.getItem("aberto")) document.documentElement.classList.add("abrindo");
+      } catch {}
+    </script>
+  </head>
+  <body>
+    <a class="pular" href="#conteudo">Pular para o conteúdo</a>
+    <div class="fundo" aria-hidden="true"></div>
+
+    <header class="topo">
+      <a class="marca" href="#inicio" aria-label="Home"><img src="img/icones/marca.png" alt="" /></a>
+      <button class="abre-menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="menu"></button>
+      <nav id="menu" aria-label="Principal">
+        <a href="#inicio">Home<small aria-hidden="true">001</small></a>
+        <a href="#sobre">Sobre mim<small aria-hidden="true">001</small></a>
+        <a href="#processos">Processos<small aria-hidden="true">002</small></a>
+        <a href="#sistemas">Sistemas<small aria-hidden="true">003</small></a>
+        <a href="#casos">Casos<small aria-hidden="true">001 a 005</small></a>
+        <a class="pilula" href="#contato">Contato<small aria-hidden="true">001</small></a>
+      </nav>
+    </header>
+
+    <!-- Quadro fixo: o script troca a lâmina que aparece dentro dele -->
+    <main class="lamina quadro" id="conteudo">
+      <section class="tela atual capa" id="inicio">
+        <a class="caso-numero" href="#casos">CASO 001</a>
+        <div class="assinatura">
+          <p class="cargo">Product Design Lead | Systems &amp; Operations</p>
+          <h1 class="titulo">Aline Dos Santos</h1>
+          <p class="resumo">
+            Trabalho com produtos digitais, software e sistemas operacionais.
+          </p>
+        </div>
+        <div class="sumario">
+          <div>
+            <h2><a href="#processos">PROCESSOS</a></h2>
+            <a href="#p2-1"><b>2.1</b> Produto, sistemas e componentes</a>
+            <a href="#p2-2"><b>2.2</b> Comportamento, decisão e escalabilidade</a>
+          </div>
+          <div>
+            <h2><a href="#sistemas">SISTEMAS</a></h2>
+            <a href="iwsites.html">100+ sites de congressos médicos entregues em 12 meses <b>3.1</b></a>
+            <a href="iwleads.html">Estruturação do modelo do IWLeads <b>3.2</b></a>
+          </div>
+        </div>
+      </section>
+
+      <section class="tela" id="sobre">
+        <p class="caso-numero">CASO 001 | Sobre mim</p>
+        <div class="rolo">
+          <div class="vista dois">
+            <div class="lado">
+              <h2 class="subtitulo">Sobre mim</h2>
+              <p class="frase">Gosto de entender como as coisas funcionam antes de decidir como podem funcionar melhor.</p>
+            </div>
+            <div class="texto">
+              <p>Meu processo começa pela investigação: observo contextos, identifico necessidades, questiono processos e conecto pontos entre pessoas, negócio e tecnologia. Acredito que encontrar o problema certo é tão importante quanto desenvolver a solução.</p>
+              <p>Gosto de transformar informações dispersas e cenários complexos em estruturas claras, criando processos, fluxos e sistemas que facilitem o trabalho e ampliem a autonomia das pessoas.</p>
+              <p>Tenho especial interesse pelo que existe além das interfaces: as decisões, regras e relações que fazem um produto funcionar. Busco soluções viáveis, sustentáveis e que possam evoluir junto com as necessidades do negócio e de seus usuários.</p>
+              <p>Acredito no básico bem feito, na documentação como ferramenta de continuidade e na evolução como parte do processo.</p>
+              <p class="fecho">Entender antes de construir. Estruturar para evoluir.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="tela" id="processos">
+        <p class="caso-numero">CASO 002 | Processos</p>
+        <div class="rolo">
+          <h2 class="so-leitor">Processos</h2>
+          <div class="vista dupla">
+            <article id="p2-1">
+              <div class="parte-titulo">
+                <p class="indice">2.1</p>
+                <h3>Produto, sistemas e componentes</h3>
+              </div>
+              <div class="texto">
+                <p>Não existe escalabilidade sem padronização. Em produtos digitais, esse padrão nasce principalmente da estrutura do negócio, suas regras e necessidades.</p>
+                <p>Um produto deve atender ao cliente, mas também precisa funcionar para o time responsável por mantê-lo e gerar retorno para a empresa. Essas três dimensões precisam coexistir.</p>
+                <p>Sistemas são, essencialmente, conjuntos de regras estruturadas e aplicadas de diferentes formas. Seus componentes materializam essas regras, transformando padrões em estruturas reutilizáveis e consistentes.</p>
+              </div>
+            </article>
+            <article id="p2-2">
+              <div class="parte-titulo">
+                <p class="indice">2.2</p>
+                <h3>Comportamento, decisão e escalabilidade</h3>
+              </div>
+              <div class="texto">
+                <p>Qual é o comportamento esperado desse software? Quanto retorno ele deve gerar para a empresa e quanto valor deve entregar ao cliente?</p>
+                <p>Acredito que todo produto precisa partir de um problema real. Nenhum software existe por acaso: ele deve ter um propósito e funcionalidades bem definidas.</p>
+                <p>A escalabilidade começa quando o cliente consegue resolver sua necessidade com autonomia. Uma ferramenta bem estruturada permite que o usuário aproveite melhor suas funcionalidades, enquanto a empresa consegue ampliar sua operação sem aumentar proporcionalmente a dependência do suporte técnico.</p>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tela" id="sistemas">
+        <p class="caso-numero">CASO 003 | Sistemas</p>
+        <div class="rolo">
+          <h2 class="so-leitor">Sistemas</h2>
+          <div class="vista dupla">
+            <article class="gancho" id="p3-1">
+              <p class="numero">3.1</p>
+              <b>100+</b>
+              <p>hotsites entregues em 12 meses</p>
+              <h3>IWSites — Estruturação do método de criação</h3>
+              <p>De uma produção artesanal a um sistema replicável de construção de hotsites.</p>
+              <a class="pilula sai" href="iwsites.html">Ver o case</a>
+            </article>
+            <article class="gancho" id="p3-2">
+              <p class="numero">3.2</p>
+              <b>29</b>
+              <p>eventos com a solução entre 2025 e 2026</p>
+              <h3>IWLeads — Estruturação da comunicação e conversão comercial</h3>
+              <p>De uma ferramenta de coleta de dados a uma plataforma comercializável em escala.</p>
+              <a class="pilula sai" href="iwleads.html">Ver o case</a>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="tela capa" id="casos">
+        <p class="caso-numero">CASOS</p>
+        <div class="assinatura">
+          <p class="cargo">001 a 005</p>
+          <h2 class="titulo">Casos</h2>
+          <p class="resumo">Casos isolados, todos ligados à mesma pessoa.</p>
+        </div>
+        <div class="sumario ligados">
+          <a href="#sobre"><b>CASO 001</b> Aline Dos Santos</a>
+          <a href="#processos"><b>CASO 002</b> Processos</a>
+          <a href="#sistemas"><b>CASO 003</b> Sistemas</a>
+          <a class="sai" href="iwsites.html"><b>CASO 004</b> IWSites</a>
+          <a class="sai" href="iwleads.html"><b>CASO 005</b> IWLeads</a>
+        </div>
+      </section>
+
+      <section class="tela capa" id="contato">
+        <p class="caso-numero">CASO 001 | Contato</p>
+        <div class="assinatura">
+          <p class="cargo">Product Design Lead | Systems &amp; Operations</p>
+          <h2 class="titulo">Contato</h2>
+          <p class="resumo"><a href="mailto:alieuserxp@gmail.com">alieuserxp@gmail.com</a></p>
+        </div>
+        <div class="sumario">
+          <div>
+            <h3>LINKEDIN</h3>
+            <a href="https://www.linkedin.com/in/galdinoaline/">galdinoaline</a>
+          </div>
+          <div>
+            <h3>CURRÍCULO</h3>
+            <a href="curriculo/Aline-Dos-Santos-Curriculo.pdf" target="_blank" rel="noopener">Abrir em PDF</a>
+          </div>
+          <div>
+            <h3>INSTAGRAM</h3>
+            <a href="https://www.instagram.com/alieuserxp/">@alieuserxp</a>
+          </div>
+        </div>
+      </section>
+      <div class="barra" aria-hidden="true"><i></i></div>
+    </main>
+
+    <script src="js/script.js"></script>
+  </body>
+</html>
